@@ -1,0 +1,19 @@
+# Gradle build outputs
+.gradle/
+build/
+
+# Android generated files
+local.properties
+*.apk
+*.aab
+*.ap_
+
+# IDE files
+.idea/
+*.iml
+.DS_Store
+
+# CRITICAL: Never commit signing credentials
+keystore.properties
+*.jks
+*.keystore

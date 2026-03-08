@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bridge theme: active before Compose takes over the window.
+         NoActionBar prevents a flicker from the system action bar. -->
+    <style name="Theme.HelloWorld" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
